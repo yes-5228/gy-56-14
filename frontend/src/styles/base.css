@@ -143,6 +143,72 @@ main {
   gap: 18px;
 }
 
+.filter-panel {
+  background: #ffffff;
+  border: 1px solid #dce3ea;
+  border-radius: 8px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: grid;
+  gap: 6px;
+}
+
+.filter-label {
+  color: #415063;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price-inputs input {
+  width: 110px;
+}
+
+.price-separator {
+  color: #9fb3c8;
+  font-weight: 600;
+}
+
+.price-unit {
+  color: #78909c;
+  font-size: 13px;
+}
+
+.reset-btn {
+  border: 1px solid #cdd6df;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #4b5563;
+  min-height: 40px;
+  padding: 0 16px;
+  font-weight: 600;
+}
+
+.reset-btn:hover {
+  background: #f5f7fa;
+}
+
+.empty-state {
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px dashed #dce3ea;
+  padding: 48px 28px;
+  color: #78909c;
+  text-align: center;
+  font-size: 14px;
+}
+
 .metrics-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
